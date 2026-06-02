@@ -1,0 +1,54 @@
+# ==========================================================
+#  Chapada e Cia Ecoturismo — configuração Apache (cPanel)
+#  Coloque este arquivo na raiz do site (ex: public_html)
+# ==========================================================
+
+# ----- Roteamento da SPA (React Router) -----
+# Faz com que links diretos (ex: /roteiros/poco-azul) funcionem,
+# em vez de retornar erro 404.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Se o arquivo ou pasta existir de verdade (assets, imagens, etc.), serve normalmente
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Qualquer outra rota é entregue ao index.html (a aplicação cuida da navegação)
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# ----- Compressão GZIP (deixa o site mais rápido) -----
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE application/xml image/svg+xml
+</IfModule>
+
+# ----- Cache dos arquivos estáticos -----
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Arquivos com nome versionado (JS, CSS, imagens, fontes): cache longo
+  ExpiresByType text/css                "access plus 1 year"
+  ExpiresByType application/javascript  "access plus 1 year"
+  ExpiresByType image/webp              "access plus 1 year"
+  ExpiresByType image/jpeg              "access plus 1 year"
+  ExpiresByType image/png               "access plus 1 year"
+  ExpiresByType image/svg+xml           "access plus 1 year"
+  ExpiresByType font/woff2              "access plus 1 year"
+
+  # HTML não deve ser cacheado, para que atualizações apareçam na hora
+  ExpiresByType text/html               "access plus 0 seconds"
+</IfModule>
+
+# ----- Página de erro também cai na aplicação -----
+ErrorDocument 404 /index.html
+
+# ----- (Opcional) Forçar HTTPS -----
+# Descomente as 3 linhas abaixo depois que o certificado SSL estiver ativo:
+# <IfModule mod_rewrite.c>
+#   RewriteCond %{HTTPS} off
+#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
