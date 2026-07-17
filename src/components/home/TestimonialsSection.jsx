@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
               variants={fadeInUp}
               className="bg-white rounded-2xl p-8 shadow-sm"
             >
-              <div className="flex gap-1 mb-4" aria-label={`Avaliação: ${rating} de 5 estrelas`}>
+              <div className="flex gap-1 mb-4" role="img" aria-label={`Avaliação: ${rating} de 5 estrelas`}>
                 {Array.from({ length: rating }).map((_, i) => (
                   <Star key={i} size={16} className="fill-amber-400 text-amber-400" />
                 ))}

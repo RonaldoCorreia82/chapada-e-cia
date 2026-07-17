@@ -29,12 +29,21 @@ export default function RoteiroCard({ roteiro }) {
           {roteiro.shortDescription}
         </p>
 
-        <div className="flex items-center gap-4 text-gray-500 text-sm mb-5 mt-auto">
+        <div className="flex items-center gap-4 text-gray-500 text-sm mb-4 mt-auto">
           <span className="flex items-center gap-1.5">
             <Clock size={14} className="text-brand-green" /> {roteiro.duration}
           </span>
           <span className="flex items-center gap-1.5">
             <Gauge size={14} className="text-brand-green" /> {roteiro.difficulty}
+          </span>
+        </div>
+
+        {/* Valor do passeio */}
+        <div className="flex items-baseline justify-between border-t border-gray-100 pt-4 mb-4">
+          <span className="text-xs uppercase tracking-widest text-gray-400">Valor</span>
+          <span className="font-heading text-xl font-black text-brand-green">
+            R$ {roteiro.price}
+            <span className="ml-1 text-xs font-body font-normal text-gray-400">/pessoa</span>
           </span>
         </div>
 
