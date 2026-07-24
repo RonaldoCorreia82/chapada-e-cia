@@ -294,10 +294,10 @@ Este roteiro requer boa preparo físico devido ao desnível e à extensão da tr
     id: 'cachoeira-da-fumacinha',
     slug: 'cachoeira-da-fumacinha',
     title: 'Cachoeira da Fumacinha',
-    shortDescription: 'A "irmã menor" da Fumaça guarda um charme todo especial: uma cachoeira de 80 metros com piscina natural formada em uma gruta encantadora.',
-    fullDescription: `Engana-se quem pensa que a Fumacinha é apenas uma versão menor da famosa Cachoeira da Fumaça. Com seus 80 metros de altura e uma piscina natural formada em uma lapa rochosa, a Fumacinha tem personalidade e beleza próprias que a tornam uma das favoritas de quem a conhece.
+    shortDescription: 'A "irmã menor" da Fumaça guarda um charme todo especial: uma cachoeira de 110 metros com piscina natural formada em uma gruta encantadora.',
+    fullDescription: `Engana-se quem pensa que a Fumacinha é apenas uma versão menor da famosa Cachoeira da Fumaça. Com seus 110 metros de altura e uma piscina natural formada em uma lapa rochosa, a Fumacinha tem personalidade e beleza próprias que a tornam uma das favoritas de quem a conhece.
 
-A trilha para chegar à Fumacinha tem cerca de 6 km e percorre um terreno mais ameno que sua famosa vizinha. O caminho atravessa matas fechadas e riachos cristalinos, com paisagens que já valem o esforço antes mesmo de chegar à cachoeira principal.
+A trilha para chegar à Fumacinha tem cerca de 18 km de extensão (ida e volta) e percorre um terreno de mata e leito de rio. O caminho atravessa matas fechadas e riachos cristalinos, com paisagens que já valem o esforço antes mesmo de chegar à cachoeira principal.
 
 A grande surpresa é a formação geológica ao redor da queda: um anfiteatro natural de pedra que cria uma acústica impressionante. O barulho da água ecoando nas paredes rochosas, combinado com a névoa que se forma na piscina, cria uma atmosfera quase mágica. Banhar-se ali é uma experiência completamente imersiva.
 
@@ -306,7 +306,7 @@ Ideal para quem quer uma alternativa à agitação da Fumaça principal, a Fumac
     difficulty: 'Moderado',
     category: 'Cachoeira',
     price: '000,00',
-    highlights: ['Cachoeira de 80m em anfiteatro de pedra', 'Piscina natural em gruta rochosa', 'Trilha intimista com pouco fluxo de turistas'],
+    highlights: ['Cachoeira de 110m em anfiteatro de pedra', 'Piscina natural em gruta rochosa', 'Trilha intimista com pouco fluxo de turistas'],
     included: ['Guia especializado certificado', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
     notIncluded: ['Alimentação e bebidas', 'Taxa de entrada'],
     image: _fumacinhaBanner,
@@ -321,9 +321,9 @@ Ideal para quem quer uma alternativa à agitação da Fumaça principal, a Fumac
     shortDescription: 'Um cânion espetacular com paredes de 100 metros e uma cachoeira que parece brotar do fim do mundo. Um dos cenários mais dramáticos da Chapada Diamantina.',
     fullDescription: `O Buracão é uma das formações geológicas mais impressionantes de toda a Chapada Diamantina. Com paredes de quartzito que se erguem a quase 100 metros de altura, o cânion forma um ambiente grandioso e quase místico que deixa qualquer visitante em silêncio reverente diante do poder da natureza.
 
-A trilha até o Buracão começa na cidade de Ibicoara e percorre cerca de 4 km por terreno relativamente plano, o que torna o acesso surpreendentemente acessível para um cenário tão monumental. O caminho passa por vegetação de cerrado e campos rupestres, com a imponência do cânion crescendo gradualmente à medida que você avança.
+A trilha até o Buracão começa na cidade de Ibicoara e percorre cerca de 6 km por terreno relativamente plano, o que torna o acesso surpreendentemente acessível para um cenário tão monumental. O caminho passa por vegetação de cerrado e campos rupestres, com a imponência do cânion crescendo gradualmente à medida que você avança.
 
-Dentro do cânion, um rio percorre a base das imponentes paredes rochosas criando uma experiência única: caminhar pela água entre as falésias, com raios de sol que cortam o espaço entre as pedras em determinados horários do dia, cria uma cena cinematográfica inesquecível. A cachoeira ao fundo completa o cenário perfeito.
+Dentro do cânion, um rio percorre a base das imponentes paredes rochosas criando uma experiência única: caminhar pela água entre as falésias, com raios de sol que cortam o espaço entre as pedras em determinados horários do dia, cria uma cena cinematográfica inesquecível. A cachoeira ao fundo, com cerca de 80 metros de queda livre, completa o cenário perfeito.
 
 O Buracão é considerado por muitos visitantes como o roteiro mais fotogênico da Chapada Diamantina. A combinação de geologia dramática, água cristalina e vegetação nativa resulta em imagens absolutamente deslumbrantes em qualquer horário do dia.`,
     duration: '1 dia',
@@ -418,7 +418,7 @@ O roteiro duplo oferece uma riqueza de paisagens e sensações que seria imposs�
     shortDescription: 'O nome diz tudo: um lugar de paz absoluta onde uma cachoeira deslizante cria o ambiente perfeito para relaxar e se reconectar com a natureza.',
     fullDescription: `A Cachoeira do Sossego é um convite ao descanso em sua forma mais pura. Com uma queda d'água que desliza suavemente por uma rocha inclinada — diferente das quedas verticais mais comuns na Chapada — o Sossego cria um ambiente de rara tranquilidade que justifica completamente seu nome.
 
-A trilha de acesso é uma das mais agradáveis da Chapada Diamantina, com apenas 3 km em terreno plano que atravessa uma mata ciliar exuberante. O caminho é sombreado durante grande parte do percurso, tornando a caminhada confortável mesmo em dias mais quentes. Ao longo do trajeto, o barulho do rio vai crescendo gradualmente, criando uma trilha sonora natural que antecipa a chegada.
+A trilha de acesso é uma das mais agradáveis da Chapada Diamantina, com 14 km de ida e volta em terreno que atravessa uma mata ciliar exuberante. O caminho é sombreado durante grande parte do percurso, tornando a caminhada confortável mesmo em dias mais quentes. Ao longo do trajeto, o barulho do rio vai crescendo gradualmente, criando uma trilha sonora natural que antecipa a chegada.
 
 A cachoeira em si é diferente de tudo que você vai ver na Chapada: em vez de cair verticalmente, a água escorrega por uma rampa de pedra lisa de cerca de 15 metros, criando um escorregador natural gigante. O poço formado na base tem temperatura agradável e profundidade suficiente para mergulhos.
 
@@ -427,7 +427,7 @@ Perfeito para quem viaja com crianças, idosos ou simplesmente prefere uma exper
     difficulty: 'Fácil',
     category: 'Cachoeira',
     price: '350,00',
-    highlights: ['Cachoeira deslizante — escorregador natural de pedra', 'Trilha sombreada de apenas 3 km', 'Ideal para crianças e toda a família'],
+    highlights: ['Cachoeira deslizante — escorregador natural de pedra', 'Trilha sombreada de 14 km (ida e volta)', 'Ideal para crianças e toda a família'],
     included: ['Guia especializado certificado', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
     notIncluded: ['Alimentação e bebidas', 'Taxa de entrada'],
     image: _sossegoBanner,
@@ -516,14 +516,14 @@ O mirante escolhido para encerrar o roteiro oferece uma perspectiva diferente e 
 
 O passeio começa com um trajeto de canoa pelos canais entre os buritizeiros — palmeiras imponentes que se erguem acima da lâmina d'água, criando corredores verdes de uma beleza absolutamente singular. A sensação de navegar silenciosamente entre esses gigantes vegetais ao amanhecer é uma das mais especiais que a Chapada pode oferecer.
 
-A fauna do Marimbus é extraordinária: jacarés tomando sol nas margens, garças, socós, colhereiros e dezenas de outras espécies de aves se misturam em uma sinfonia visual e sonora única. Os guias especializados ajudam a identificar as espécies e explicam o delicado equilíbrio ecológico deste bioma.
+A fauna do Marimbus é extraordinária: dezenas de espécies de aves se misturam em uma sinfonia visual e sonora única. Os guias especializados ajudam a identificar as espécies e explicam o delicado equilíbrio ecológico deste bioma.
 
 O roteiro também inclui um trecho de trilha pelas margens dos alagados, com oportunidade de banho no rio e observação mais detalhada da vegetação rupestre. Uma experiência completamente diferente de qualquer outra na Chapada.`,
     duration: '1 dia',
     difficulty: 'Fácil',
     category: 'Trilha',
     price: '580,00',
-    highlights: ['Passeio de canoa entre buritizeiros centenários', 'Observação de jacarés e aves aquáticas', 'Ecossistema único que não existe em outro lugar da Chapada'],
+    highlights: ['Passeio de canoa entre buritizeiros centenários', 'Ecossistema único que não existe em outro lugar da Chapada'],
     included: ['Guia especializado em ecoturismo', 'Passeio de canoa', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
     notIncluded: ['Alimentação e bebidas', 'Repelente (essencial — levar de casa)'],
     image: _marimbusBanner,
@@ -592,13 +592,13 @@ Dia 2 — Morro do Castelo: trilha de 9 km com banhos em rios e cachoeiras ao lo
 
 Dia 3 — Cachoeirão: trilha de 18 km até a impressionante cachoeira de 285 metros de queda livre. Ao fim do dia, deslocamento para Ibicoara, onde fazemos o pernoite.
 
-Dia 4 — Cachoeira do Buracão: trilha de 6 km até a queda de 85 metros dentro do cânion. Pernoite no Baixão.
+Dia 4 — Cachoeira do Buracão: trilha de 6 km até a queda de 80 metros dentro do cânion. Pernoite no Baixão.
 
 Dia 5 — Cachoeira do Mosquito (trilha de 2 km até a queda de 30 m), Poço do Diabo (trilha de 2 km) e Morro do Pai Inácio (1 km), com pôr do sol no alto se o clima permitir.
 
 Dia 6 — Poço Encantado e Poço Azul: visita e banho nas cavernas de águas azuis cristalinas. Em seguida, deslocamento para a vila histórica de Igatu, onde pernoitamos.
 
-Dia 7 — Cachoeira da Fumacinha: com saída às 7h, encaramos uma trilha de 18 km (sendo 4 km pelo leito do rio) até a queda de 100 metros. Ao final, deslocamento para Mucugê, encerrando a expedição.`,
+Dia 7 — Cachoeira da Fumacinha: com saída às 7h, encaramos uma trilha de 18 km (sendo 4 km pelo leito do rio) até a queda de 110 metros. Ao final, deslocamento para Mucugê, encerrando a expedição.`,
     duration: '7 dias',
     difficulty: 'Difícil',
     category: 'Multi-dias',
@@ -633,7 +633,7 @@ Dia 7 — Cachoeira da Fumacinha: com saída às 7h, encaramos uma trilha de 18 
     slug: 'sitio-arqueologico-serra-das-paridas',
     title: 'Sítio Arqueológico Serra das Paridas',
     shortDescription: 'Uma viagem no tempo: pinturas rupestres com milhares de anos revelam os habitantes originais da Chapada em um cenário de beleza natural singular.',
-    fullDescription: `A Serra das Paridas guarda um dos mais importantes sítios arqueológicos da Chapada Diamantina, com pinturas rupestres que têm entre 3.000 e 6.000 anos de idade. Estas marcas dos primeiros habitantes da região são um portal direto para um passado remoto que conecta o visitante com a história profunda do Brasil.
+    fullDescription: `A Serra das Paridas guarda um dos mais importantes sítios arqueológicos da Chapada Diamantina, com pinturas rupestres que têm entre 8 a 12 mil anos de idade. Estas marcas dos primeiros habitantes da região são um portal direto para um passado remoto que conecta o visitante com a história profunda do Brasil.
 
 A trilha de acesso tem 5 km e percorre um terreno de campos rupestres com visões panorâmicas deslumbrantes da Serra. A vegetação de caatinga e cerrado deste trecho é especialmente rica em espécies endêmicas, e a fauna local inclui lagartos e aves pouco comuns que habitam as fendas e paredões rochosos.
 
@@ -644,7 +644,7 @@ O pôr do sol visto da Serra das Paridas é um espetáculo que poucos turistas c
     difficulty: 'Fácil',
     category: 'Arqueológico',
     price: '560,00',
-    highlights: ['Pinturas rupestres com até 6.000 anos de idade', 'Vegetação rupestre com espécies endêmicas', 'Guia especializado em arqueologia regional'],
+    highlights: ['Pinturas rupestres com até 12 mil anos de idade', 'Vegetação rupestre com espécies endêmicas', 'Guia especializado em arqueologia regional'],
     included: ['Guia especializado em patrimônio arqueológico', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
     notIncluded: ['Alimentação e bebidas', 'Taxa de entrada no sítio arqueológico'],
     image: _paridasGallery[0],
@@ -703,12 +703,12 @@ O itinerário de 5 dias permite explorar o vale em um ritmo mais tranquilo, com 
 
 A convivência com os moradores do vale ao longo de 5 dias cria vínculos genuínos e revela aspectos da vida no Pati que uma visita rápida nunca permitiria. As histórias contadas pelos guias locais — sobre a origem das famílias, as tradições, os desafios e as alegrias de viver em um dos lugares mais isolados e belos do Brasil — são tão ricas quanto as paisagens.
 
-O dia final da travessia, com a saída pelo Ribeirão do Meio em direção a Lençóis, encerra a jornada de forma épica: um longo percurso de rio, com banhos nas corredeiras e piscinas naturais, antes de chegar à cidade histórica de Lençóis com a sensação de ter vivido algo verdadeiramente extraordinário.`,
+O dia final da travessia, com saída às 06:00 da manhã com destino à cidade de Andaraí, subindo a serra do Império e descendo a serra do Ramalho, encerra a jornada com a sensação de ter vivido algo verdadeiramente extraordinário.`,
     duration: '5 dias',
     difficulty: 'Difícil',
     category: 'Multi-dias',
     price: '2.890,00',
-    highlights: ['Cachoeirão de 100m exclusivo da versão de 5 dias', 'Imersão cultural com moradores tradicionais do vale', 'Saída épica pelo Rio Ribeirão do Meio com banhos nas corredeiras'],
+    highlights: ['Cachoeirão de 100m exclusivo da versão de 5 dias', 'Imersão cultural com moradores tradicionais do vale', 'Saída por Andaraí, subindo a serra do Império e descendo a serra do Ramalho'],
     included: ['Guia especializado de travessia por todos os dias', 'Hospedagem em casas de moradores do vale', 'Todas as refeições durante a travessia', 'Seguro de acidentes pessoais'],
     notIncluded: ['Passagem de avião/ônibus até Lençóis', 'Equipamento de trekking (mochila de 40L, botas impermeáveis, bastões)'],
     image: _valePati5Gallery[0],

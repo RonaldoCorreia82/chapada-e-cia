@@ -258,7 +258,7 @@ Praticamente desconhecida pelo turismo de massa, o Cachoeirão é a joia secreta
 
 **Como visitar**: Exclusivo para quem faz a travessia do Vale do Pati em 5 dias.
 
-## 4ª Posição: Cachoeira da Fumacinha — 80 metros
+## 4ª Posição: Cachoeira da Fumacinha — 110 metros
 
 A irmã menor da Fumaça tem suas próprias vantagens: o anfiteatro rochoso ao redor amplifica o barulho da queda e cria uma nevoa que envolve o visitante de forma muito mais intimista que a gigante vizinha. A piscina na base convida ao banho em uma das paisagens mais dramáticas da Chapada.
 
