@@ -76,7 +76,7 @@ export default function ChapadaPage() {
               </h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  A Chapada Diamantina é um parque nacional localizado no centro-oeste do estado da Bahia, com seus 30 mil km quadrados abrangendo 24 municípios. Criado em 1985, o parque reúne uma das paisagens mais diversificadas e espetaculares do Brasil, combinando serras, chapadas, cânions, cachoeiras, cavernas e rios de rara beleza.
+                  A Chapada Diamantina fica localizada no coração da Bahia. Na região está um Parque Nacional que abriga uma bacia hídrica de grande importância para o estado baiano, com nascentes e rios que abastecem boa parte do território. Criado em 1985, o parque reúne uma das paisagens mais diversificadas e espetaculares do Brasil, combinando serras, chapadas, cânions, cachoeiras, cavernas e rios de rara beleza.
                 </p>
                 <p>
                   O nome vem da combinação de "chapada" — denominação para os planaltos sedimentares da região — com "diamantina", referência à histórica extração de diamantes que marcou profundamente a região nos séculos XVIII e XIX. As cidades de Lençóis, Mucugê, Palmeiras e Ibicoara são os principais centros de visitação.

@@ -635,7 +635,7 @@ Dia 7 — Cachoeira da Fumacinha: com saída às 7h, encaramos uma trilha de 18 
     shortDescription: 'Uma viagem no tempo: pinturas rupestres com milhares de anos revelam os habitantes originais da Chapada em um cenário de beleza natural singular.',
     fullDescription: `A Serra das Paridas guarda um dos mais importantes sítios arqueológicos da Chapada Diamantina, com pinturas rupestres que têm entre 8 a 12 mil anos de idade. Estas marcas dos primeiros habitantes da região são um portal direto para um passado remoto que conecta o visitante com a história profunda do Brasil.
 
-A trilha de acesso tem 5 km e percorre um terreno de campos rupestres com visões panorâmicas deslumbrantes da Serra. A vegetação de caatinga e cerrado deste trecho é especialmente rica em espécies endêmicas, e a fauna local inclui lagartos e aves pouco comuns que habitam as fendas e paredões rochosos.
+A trilha de acesso tem 800m e percorre um terreno de campos rupestres com visões panorâmicas deslumbrantes da Serra. A vegetação de caatinga e cerrado deste trecho é especialmente rica em espécies endêmicas, e a fauna local inclui lagartos e aves pouco comuns que habitam as fendas e paredões rochosos.
 
 As pinturas rupestres estão distribuídas em vários painéis ao longo da trilha, cada um com características próprias. As representações incluem figuras humanas, animais, cenas de caça e padrões geométricos. Nossos guias, treinados em arqueologia regional, explicam o contexto histórico e cultural de cada grupo de pinturas, tornando a visita uma experiência genuinamente educativa.
 
