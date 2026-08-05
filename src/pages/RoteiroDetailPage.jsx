@@ -17,6 +17,46 @@ const galeriaFallback = [
   'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&h=400&fit=crop',
 ]
 
+// Divide a descrição em blocos: ## título, ### subtítulo, listas (- ou *) e parágrafos (linha a linha)
+function parseDescriptionBlocks(text) {
+  const blocks = []
+  let currentList = null
+
+  const flushList = () => {
+    if (currentList) {
+      blocks.push({ type: 'ul', items: currentList })
+      currentList = null
+    }
+  }
+
+  text.split('\n').forEach((rawLine) => {
+    const line = rawLine.trim()
+    if (line === '') {
+      flushList()
+      return
+    }
+    if (line.startsWith('## ')) {
+      flushList()
+      blocks.push({ type: 'h3', text: line.slice(3) })
+      return
+    }
+    if (line.startsWith('### ')) {
+      flushList()
+      blocks.push({ type: 'h4', text: line.slice(4) })
+      return
+    }
+    if (line.startsWith('- ') || line.startsWith('* ')) {
+      if (!currentList) currentList = []
+      currentList.push(line.slice(2))
+      return
+    }
+    flushList()
+    blocks.push({ type: 'p', text: line })
+  })
+  flushList()
+  return blocks
+}
+
 export default function RoteiroDetailPage() {
   const { slug } = useParams()
   const roteiro = getRoteiroBySlug(slug)
@@ -88,11 +128,35 @@ export default function RoteiroDetailPage() {
               >
                 {/* Descrição completa */}
                 <motion.div variants={fadeInUp}>
-                  <h2 className="font-heading text-2xl font-bold text-brand-green-dark mb-5">Sobre este roteiro</h2>
-                  <div className="prose prose-lg text-gray-600 leading-relaxed space-y-4">
-                    {roteiro.fullDescription.split('\n\n').map((para, i) => (
-                      <p key={i}>{para.trim()}</p>
-                    ))}
+                  <div className="prose prose-lg text-gray-600 leading-relaxed">
+                    {parseDescriptionBlocks(roteiro.fullDescription).map((block, i) => {
+                      if (block.type === 'h3') {
+                        return (
+                          <h3 key={i} className="font-heading text-xl font-bold text-black mt-8 mb-3 first:mt-0">
+                            {block.text}
+                          </h3>
+                        )
+                      }
+                      if (block.type === 'h4') {
+                        return (
+                          <h4 key={i} className="font-heading text-base font-bold text-black mt-5 mb-2">
+                            {block.text}
+                          </h4>
+                        )
+                      }
+                      if (block.type === 'ul') {
+                        return (
+                          <ul key={i} className="list-disc list-inside space-y-1.5 my-4">
+                            {block.items.map((item, j) => (
+                              <li key={j}>{item}</li>
+                            ))}
+                          </ul>
+                        )
+                      }
+                      return (
+                        <p key={i} className="mb-3">{block.text}</p>
+                      )
+                    })}
                   </div>
                 </motion.div>
 

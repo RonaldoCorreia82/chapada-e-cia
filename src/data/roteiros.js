@@ -201,13 +201,15 @@ export const roteiros = [
     slug: 'aguas-claras',
     title: 'Águas Claras',
     shortDescription: 'Mergulhe em piscinas naturais de água cristalina em meio à vegetação exuberante da Chapada. Um roteiro refrescante ideal para famílias e iniciantes.',
-    fullDescription: `As Águas Claras são um dos segredos mais bem guardados da Chapada Diamantina. Localizadas em uma região de mata ciliar preservada, as piscinas naturais apresentam uma transparência impressionante, permitindo visualizar cada detalhe do fundo rochoso enquanto se banha em suas águas frescas.
+    fullDescription: `## Trilha das Águas Claras
 
-A trilha de acesso percorre um caminho suave pela Mata Atlântica, com cerca de 2 km de extensão, passando por corredeiras e pequenas quedas d'água que tornam o trajeto tão especial quanto o destino. Ao longo do percurso, nossos guias explicam sobre a flora e fauna locais, tornando a experiência também educativa.
+A Trilha das Águas Claras passa por um vale cercado de lindas montanhas e de vegetação rasteira típica da Chapada, até chegar a uma piscina natural com uma pequena queda-d'água de águas cristalinas, localizada dentro do Parque Nacional da Chapada Diamantina, próxima à base do incrível Morrão.
 
-Ao chegar, você encontrará diferentes poços naturais com profundidades variadas, perfeitos para banho e mergulho. A vegetação ao redor oferece sombra natural e um cenário de tirar o fôlego, com paredões rochosos cobertos de bromélias e orquídeas silvestres.
+Durante o percurso, teremos uma vista de tirar o fôlego do impressionante Morro do Pai Inácio e do Morrão, belos cartões-postais da Chapada Diamantina.
 
-Este roteiro é especialmente indicado para quem está visitando a Chapada pela primeira vez ou para famílias com crianças. A trilha acessível e o ambiente seguro garantem uma experiência completa para todos os perfis de viajantes.`,
+A caminhada é feita, em grande parte, por terreno plano e de fácil acesso, até chegar à piscina natural, onde é possível tomar um banho revigorante e desfrutar de um descanso merecido.
+
+São 14 km de trilha, ida e volta, e 60 km de carro (ida e volta), saindo de Lençóis.`,
     duration: '1 dia',
     difficulty: 'Fácil',
     category: 'Cachoeira',
@@ -484,27 +486,27 @@ O dia termina com a subida ao Morro do Pai Inácio, onde o pôr do sol transform
     featured: false,
   },
   {
-    id: 'gruta-torrinha-pratinha-mirante',
-    slug: 'gruta-torrinha-pratinha-mirante',
-    title: 'Gruta Torrinha, Pratinha e Mirante',
+    id: 'caverna-torrinha-pratinha-mirante',
+    slug: 'caverna-torrinha-pratinha-mirante',
+    title: 'Caverna Torrinha, Pratinha e Mirante',
     shortDescription: 'A maior caverna do Brasil, o poço de água mais cristalina da Chapada e um mirante deslumbrante — a trindade perfeita para um dia inesquecível.',
-    fullDescription: `Uma variação especial do roteiro das grutas, este itinerário substitui o Pai Inácio por um mirante menos visitado mas igualmente espetacular, garantindo uma experiência mais exclusiva e com menos aglomeração de turistas.
+    fullDescription: `Uma variação especial do roteiro das cavernas, este itinerário substitui o Pai Inácio por um mirante menos visitado mas igualmente espetacular, garantindo uma experiência mais exclusiva e com menos aglomeração de turistas.
 
-A Gruta da Torrinha abre o dia com toda a sua grandiosidade. Com mais de 6 km de extensão mapeada, a caverna impressiona pela escala de suas câmaras internas e pela riqueza de suas formações. O percurso guiado inclui as mais belas galerias, com destaque para a Câmara dos Espelhos, onde o teto coberto de cristais de calcita cria um efeito visual absolutamente surreal.
+A Caverna da Torrinha abre o dia com toda a sua grandiosidade. Com mais de 6 km de extensão mapeada, a caverna impressiona pela escala de suas câmaras internas e pela riqueza de suas formações. O percurso guiado inclui as mais belas galerias, com destaque para a Câmara dos Espelhos, onde o teto coberto de cristais de calcita cria um efeito visual absolutamente surreal.
 
-A Pratinha surge depois como um contraste perfeito: da escuridão fria da caverna para a clareza absoluta do poço turquesa. Banhar-se na Pratinha depois de explorar as grutas tem uma dimensão quase ritualística — é como emergir de um mundo subterrâneo para a luminosidade do dia.
+A Pratinha surge depois como um contraste perfeito: da escuridão fria da caverna para a clareza absoluta do poço turquesa. Banhar-se na Pratinha depois de explorar as cavernas tem uma dimensão quase ritualística — é como emergir de um mundo subterrâneo para a luminosidade do dia.
 
 O mirante escolhido para encerrar o roteiro oferece uma perspectiva diferente e privilegiada da Chapada, com menos visitantes que os pontos tradicionais. A experiência de contemplar a imensidão da chapada com quase ninguém ao redor tem um valor que vai muito além do visual.`,
     duration: '1 dia',
     difficulty: 'Fácil',
     category: 'Caverna',
     price: '660,00',
-    highlights: ['Câmara dos Espelhos na Gruta Torrinha', 'Natação no cristalino Poço da Pratinha', 'Mirante exclusivo com vista privilegiada'],
+    highlights: ['Câmara dos Espelhos na Caverna Torrinha', 'Natação no cristalino Poço da Pratinha', 'Mirante exclusivo com vista privilegiada'],
     included: ['Guia especializado', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
-    notIncluded: ['Alimentação e bebidas', 'Taxa de entrada nas grutas', 'Equipamento de snorkel'],
+    notIncluded: ['Alimentação e bebidas', 'Taxa de entrada nas cavernas', 'Equipamento de snorkel'],
     image: _torrinhaCover,
     gallery: _torrinhaGallery,
-    tags: ['gruta', 'pratinha', 'mirante', 'caverna', 'exclusivo'],
+    tags: ['caverna', 'pratinha', 'mirante', 'exclusivo'],
     featured: false,
   },
   {
@@ -556,24 +558,45 @@ O Parque da Muritiba complementa a experiência com uma área de preservação b
     featured: false,
   },
   {
-    id: 'poco-azul-e-poco-encantado',
-    slug: 'poco-azul-e-poco-encantado',
+    id: 'poco-encantado-e-poco-azul',
+    slug: 'poco-encantado-e-poco-azul',
     title: 'Poço Azul e Poço Encantado',
-    shortDescription: 'A dupla mais mágica da Chapada: dois poços subterrâneos com águas de azul irreal. Um dia inteiro dedicado ao que há de mais extraordinário na natureza baiana.',
-    fullDescription: `Se o Poço Azul sozinho já é considerado um dos destinos mais espetaculares do Brasil, imagina combiná-lo com o Poço Encantado em um único dia de pura magia. Este roteiro é o favorito de quem quer viver a experiência máxima da Chapada Diamantina e levar para casa memórias que durarão para sempre.
+    shortDescription: 'A dupla mais mágica da Chapada: o misterioso Poço Encantado e as águas cristalinas do Poço Azul, com um feixe de luz deslumbrante entre abril e setembro.',
+    fullDescription: `## Poço Encantado
+O Poço Encantado é um destino incrível para quem ama a natureza! Embora o banho nas águas do poço seja proibido, a visita vale muito a pena, especialmente entre os meses de abril e setembro. Nessa época, os raios solares criam um feixe de luz deslumbrante, deixando a água ainda mais azulada e amarelada, que se reflete nas águas cristalinas, proporcionando um espetáculo visual único.
+### Detalhes da Visita
+Nível de Dificuldade: Leve.
+Distância da Trilha a Pé: A trilha é curta e inclui uma escadaria longa que leva até o interior do Poço Encantado.
+### O que Levar 📸🥾
 
-O Poço Encantado antecede o Azul no itinerário. Com características similares mas personalidade própria, o Encantado exibe uma névoa natural que se forma sobre a superfície da água em certas condições atmosféricas, adicionando uma camada de mistério ao cenário já extraordinário. A câmara rochosa que o abriga tem dimensões maiores, com uma abertura que permite a entrada de luz de um ângulo diferente.
+* Câmera fotográfica ou celular: Para registrar a beleza do local.
+* Tênis ou botas de trilha: Para uma melhor experiência durante a caminhada.
+* Lanterna: Especialmente se você planeja explorar áreas mais escuras da gruta.
 
-O Poço Azul, visitado na sequência, é o grand finale perfeito. Depois de já estar encantado pelo Encantado (que coincidência de nome!), mergulhar nas águas azuis-turquesa do Azul com os raios de sol no auge é uma experiência de arrepiar. A diferença de luz, cor e atmosfera entre os dois poços torna a comparação fascinante.
-
-O percurso entre os dois poços atravessa uma região de beleza cênica impressionante, com mirantes naturais e formações rochosas que valem cada quilômetro. É um dia completo, intenso e absolutamente inesquecível.`,
+Preparado para uma aventura mágica? O Poço Encantado promete momentos inesquecíveis e fotos incríveis!
+## Poço Azul
+O Poço Azul é um encantador poço com águas cristalinas e azuladas. Entre abril e setembro, ele fica ainda mais azul com os raios solares que incidem sobre as águas. Este é um dos principais atrativos da região, ideal para quem busca contato com a natureza e um pouco de aventura em um poço formado por rochas calcárias.
+### Atrações
+Flutuação: A principal atividade nas águas do poço, com um belo feixe de luz refletindo nas águas.
+### Dificuldade da Trilha
+Nível: A trilha até o poço é considerada de grau leve, com escadas de madeira.
+Distância: São apenas 300 metros.
+### Informações Práticas
+Distância de Lençóis: Aproximadamente 180 km (ida e volta).
+Melhor Época para Visitar: Os meses de abril a setembro são recomendados para aproveitar ao máximo a beleza do poço.
+Tempo de permanência no local: Aproximadamente 20 minutos.
+### Dicas
+Prepare-se: Leve roupa de banho e toalha.
+Câmera: Não esqueça a câmera para registrar os melhores momentos desse passeio e a beleza do lugar!
+### Conclusão
+Visitar o Poço Azul é uma experiência mágica que combina natureza, aventura e momentos de relaxamento. Aproveite para se conectar com a beleza natural da Chapada Diamantina.`,
     duration: '1 dia',
     difficulty: 'Fácil',
     category: 'Cachoeira',
     price: '540,00',
-    highlights: ['Poço Encantado com névoa mística e águas cristalinas', 'Poço Azul com iluminação solar espetacular', 'Dois poços subterrâneos únicos no mundo em um único dia'],
+    highlights: ['Feixe de luz solar deslumbrante entre abril e setembro', 'Flutuação nas águas cristalinas do Poço Azul', 'Contemplação do misterioso Poço Encantado'],
     included: ['Guia especializado', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
-    notIncluded: ['Alimentação e bebidas', 'Taxa de entrada em ambos os poços', 'Equipamento de snorkel (recomendado)'],
+    notIncluded: ['Alimentação e bebidas', 'Taxa de entrada em ambos os poços', 'Equipamento de snorkel para o Poço Azul (opcional)'],
     image: _pocoAzulEncBanner,
     gallery: _pocoAzulEncGallery,
     tags: ['poço azul', 'poço encantado', 'grotto', 'mergulho', 'imperdível'],
