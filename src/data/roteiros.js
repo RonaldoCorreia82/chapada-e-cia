@@ -275,7 +275,7 @@ Devido à intensidade das trilhas e às condições climáticas variáveis, este
     shortDescription: 'Vista panorâmica deslumbrante da maior cachoeira do Brasil. Do alto da falésia, o mirante revela um dos cenários mais épicos da Chapada Diamantina.',
     fullDescription: `Se "Por Baixo" é avassalador, "Por Cima" é sublime. O roteiro até o mirante da Cachoeira da Fumaça oferece uma das vistas panorâmicas mais espetaculares de toda a Chapada Diamantina, com o vale do Capão se abrindo em toda sua grandiosidade diante dos seus olhos.
 
-A trilha começa na comunidade do Pai Inácio e sobe pelo chapadão até o topo da falésia. São cerca de 8 km de trilha com desnível considerável, passando por campos de altitude, afloramentos rochosos e vegetação rupestre típica da Chapada — especialmente lindos durante a estação chuvosa, quando as flores silvestres colorem tudo ao redor.
+A trilha inicia próxima a vila do capão sendo 6 km de ida sendo cerca de 2 km de subida íngreme e forte exigência física no começo. E os 4 km restantes até o mirante são em terreno plano e mais tranquilo pelos gerais, passando por campos de afloramentos rochosos e vegetação rupestre típica da Chapada — especialmente lindos durante a estação chuvosa, quando as flores silvestres colorem tudo ao redor.
 
 No mirante, a 340 metros acima do vale, a sensação é de estar no topo do mundo. A água que surge do nada no chapadão e despenca para o vale abaixo cria uma cena de rara beleza. Nos dias de vento, a queda se transforma literalmente em névoa antes de chegar à base, fenômeno que explica o nome icônico.
 
@@ -352,7 +352,7 @@ O Buracão é considerado por muitos visitantes como o roteiro mais fotogênico 
 
 No primeiro dia, encaramos cerca de 16 km de trilha por mata preservada, habitat de diversas espécies de pássaros endêmicos da Chapada. O caminho atravessa córregos e exige a travessia de poços de águas cristalinas até alcançarmos o ponto de acampamento, montado em meio à natureza selvagem. Ao cair da noite, o céu estrelado longe de qualquer luz artificial é um espetáculo à parte.
 
-As piscinas naturais do Mixila exibem uma coloração verde-esmeralda característica, formando uma sequência de poços em patamares rochosos com profundidades e temperaturas diferentes — o cenário perfeito para banhos revigorantes em meio à mata virgem. Pedras lisas bordadas por samambaias e bromélias completam a atmosfera serena e quase intocada do lugar.
+As piscinas naturais do Mixila exibem uma coloração escura característica das águas da chapada com poços acompanhado de paredões rochosos e profundidades e temperaturas diferentes — o cenário perfeito para banhos revigorantes em meio à mata virgem. Pedras lisas bordadas por samambaias e bromélias completam a atmosfera serena e quase intocada do lugar.
 
 No segundo dia, percorremos cerca de 12 km de volta, fechando uma travessia inesquecível. Toda a estrutura de acampamento e a alimentação completa (com opções vegana e vegetariana) são fornecidas, e nossos guias especializados garantem segurança e suporte do início ao fim da aventura.`,
     duration: '2 dias',
