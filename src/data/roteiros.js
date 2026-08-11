@@ -359,7 +359,7 @@ No segundo dia, percorremos cerca de 12 km de volta, fechando uma travessia ines
     difficulty: 'Difícil',
     category: 'Multi-dias',
     price: '1.800,00',
-    highlights: ['Piscinas cor de esmeralda em mata virgem', 'Acampamento selvagem sob o céu estrelado', 'Travessia de poços de águas cristalinas', 'Observação de pássaros endêmicos'],
+    highlights: ['Piscinas de águas escuras entre paredões rochosos', 'Acampamento selvagem sob o céu estrelado', 'Travessia de poços de águas cristalinas', 'Observação de pássaros endêmicos'],
     details: [
       { label: 'Duração', value: '2 dias / 1 noite em acampamento selvagem' },
       { label: 'Dificuldade', value: 'Avançado — exige boa forma física e experiência em trekking' },
