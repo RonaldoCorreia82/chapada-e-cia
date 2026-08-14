@@ -470,7 +470,7 @@ A combinação dos dois ambientes — o interior misterioso da caverna e a grand
 
 A Gruta Lapa Doce é uma das maiores grutas calcárias do Brasil, com uma entrada monumental que impressiona já nos primeiros metros. Seu interior esconde formações espeleotêmicas únicas, incluindo colunas e cortinas de calcita que se destacam pela delicadeza e pela escala impressionante. A visita guiada percorre as principais galerias em um roteiro de aproximadamente 1 hora.
 
-O Poço da Pratinha é uma experiência completamente diferente: um poço de água azul-turquesa de uma clareza sobrenatural, onde é possível ver o fundo a mais de 10 metros de profundidade. A mergulho livre nas suas águas frias e transparentes é uma sensação que não tem comparação. A iluminação natural que penetra pela abertura cria reflexos de luz na água que parecem mágicos.
+O Poço da Pratinha é uma experiência completamente diferente: um poço de água azul-turquesa de uma clareza sobrenatural, onde é possível ver o fundo a 1,8 metros de profundidade. A mergulho livre nas suas águas frias e transparentes é uma sensação que não tem comparação. A iluminação natural que penetra pela abertura cria reflexos de luz na água que parecem mágicos.
 
 O dia termina com a subida ao Morro do Pai Inácio, onde o pôr do sol transforma a Chapada em um espetáculo de cores quentes que encerra a jornada de forma absolutamente perfeita.`,
     duration: '1 dia',
