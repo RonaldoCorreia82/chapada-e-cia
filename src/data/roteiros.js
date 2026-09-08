@@ -299,11 +299,11 @@ Este roteiro requer boa preparo físico devido ao desnível e à extensão da tr
     shortDescription: 'A "irmã menor" da Fumaça guarda um charme todo especial: uma cachoeira de 110 metros com piscina natural formada em uma gruta encantadora.',
     fullDescription: `Engana-se quem pensa que a Fumacinha é apenas uma versão menor da famosa Cachoeira da Fumaça. Com seus 110 metros de altura e uma piscina natural formada em uma lapa rochosa, a Fumacinha tem personalidade e beleza próprias que a tornam uma das favoritas de quem a conhece.
 
-A trilha para chegar à Fumacinha tem cerca de 18 km de extensão (ida e volta) e percorre um terreno de mata e leito de rio. O caminho atravessa matas fechadas e riachos cristalinos, com paisagens que já valem o esforço antes mesmo de chegar à cachoeira principal.
+A trilha para chegar à Fumacinha tem cerca de 18 km de extensão (ida e volta) e percorre um terreno de mata e leito de rio. O caminho atravessa matas fechadas e águas de cor escura predominante na chapada Diamantina com paisagens que já valem o esforço antes mesmo de chegar à cachoeira principal.
 
 A grande surpresa é a formação geológica ao redor da queda: um anfiteatro natural de pedra que cria uma acústica impressionante. O barulho da água ecoando nas paredes rochosas, combinado com a névoa que se forma na piscina, cria uma atmosfera quase mágica. Banhar-se ali é uma experiência completamente imersiva.
 
-Ideal para quem quer uma alternativa à agitação da Fumaça principal, a Fumacinha combina beleza natural intensa com uma trilha mais acessível e um ambiente mais intimista. Costuma ter muito menos visitantes, tornando a experiência ainda mais especial.`,
+ideal para aventureiros quem buscam trilhas longas com percurso de 1 dias e muita agitação, a Fumacinha combina beleza natural intensa com uma trilha mais acessível e um ambiente mais intimista. Costuma ter muito menos visitantes, tornando a experiência ainda mais especial.`,
     duration: '1 dia',
     difficulty: 'Moderado',
     category: 'Cachoeira',
@@ -325,7 +325,7 @@ Ideal para quem quer uma alternativa à agitação da Fumaça principal, a Fumac
 
 A trilha até o Buracão começa na cidade de Ibicoara e percorre cerca de 6 km por terreno relativamente plano, o que torna o acesso surpreendentemente acessível para um cenário tão monumental. O caminho passa por vegetação de cerrado e campos rupestres, com a imponência do cânion crescendo gradualmente à medida que você avança.
 
-Dentro do cânion, um rio percorre a base das imponentes paredes rochosas criando uma experiência única: caminhar pela água entre as falésias, com raios de sol que cortam o espaço entre as pedras em determinados horários do dia, cria uma cena cinematográfica inesquecível. A cachoeira ao fundo, com cerca de 80 metros de queda livre, completa o cenário perfeito.
+Dentro do cânion, um rio percorre a base das imponentes paredes rochosas criando uma experiência única: nadar pela água entre os paredões do cânion, com raios de sol que cortam o espaço entre as pedras em determinados horários do dia, cria uma cena cinematográfica inesquecível. A cachoeira ao fundo, com cerca de 80 metros de queda livre, completa o cenário perfeito.
 
 O Buracão é considerado por muitos visitantes como o roteiro mais fotogênico da Chapada Diamantina. A combinação de geologia dramática, água cristalina e vegetação nativa resulta em imagens absolutamente deslumbrantes em qualquer horário do dia.`,
     duration: '1 dia',
@@ -422,9 +422,9 @@ O roteiro duplo oferece uma riqueza de paisagens e sensações que seria imposs�
 
 A trilha de acesso é uma das mais agradáveis da Chapada Diamantina, com 14 km de ida e volta em terreno que atravessa uma mata ciliar exuberante. O caminho é sombreado durante grande parte do percurso, tornando a caminhada confortável mesmo em dias mais quentes. Ao longo do trajeto, o barulho do rio vai crescendo gradualmente, criando uma trilha sonora natural que antecipa a chegada.
 
-A cachoeira em si é diferente de tudo que você vai ver na Chapada: em vez de cair verticalmente, a água escorrega por uma rampa de pedra lisa de cerca de 15 metros, criando um escorregador natural gigante. O poço formado na base tem temperatura agradável e profundidade suficiente para mergulhos.
+Na volta há a possibilidade de passar pelo Ribeirão do Meio, uma cachoeira que em vez de cair verticalmente, a água escorrega por uma rampa de pedra lisa de cerca de 15 metros, criando um escorregador natural gigante. O poço formado na base tem temperatura agradável e profundidade suficiente para mergulhos.
 
-Perfeito para quem viaja com crianças, idosos ou simplesmente prefere uma experiência mais leve e contemplativa. O Sossego combina acessibilidade com uma beleza natural genuína e inesquecível.`,
+Exige condicionamento físico não é ideal para crianças e idosos local de leito de rio escorregadias o que torna trilha um pouco mais técnica e de nível moderada avançada. O Sossego combina acessibilidade com uma beleza natural genuína e inesquecível.`,
     duration: '1 dia',
     difficulty: 'Fácil',
     category: 'Cachoeira',
@@ -513,10 +513,10 @@ O mirante escolhido para encerrar o roteiro oferece uma perspectiva diferente e 
     id: 'pantanal-marimbus-roncador',
     slug: 'pantanal-marimbus-roncador',
     title: 'Pantanal Marimbus Roncador',
-    shortDescription: 'Explore o "Pantanal Baiano" — um ecossistema único de buritizais e alagados que abriga uma fauna impressionante, em passeio de canoa por uma paisagem mágica.',
-    fullDescription: `O Pantanal Marimbus é um dos segredos mais bem guardados da Chapada Diamantina. Este ecossistema único, formado pelo alagamento sazonal do Rio Santo Antônio com o Riacho do Roncador, criou um ambiente de buritizais, taboa e vegetação aquática que lembra o famoso Pantanal Mato-Grossense, mas com toda a energia e biodiversidade do Nordeste brasileiro.
+    shortDescription: 'Explore o "Pantanal Baiano" — um ecossistema único de dendezais e alagados que abriga uma fauna impressionante, em passeio de canoa por uma paisagem mágica.',
+    fullDescription: `O Pantanal Marimbus é um dos segredos mais bem guardados da Chapada Diamantina. Este ecossistema único, formado pelo alagamento sazonal do Rio Santo Antônio com o Riacho do Roncador, criou um ambiente de dendezais, taboa e vegetação aquática que lembra o famoso Pantanal Mato-Grossense, mas com toda a energia e biodiversidade do Nordeste brasileiro.
 
-O passeio começa com um trajeto de canoa pelos canais entre os buritizeiros — palmeiras imponentes que se erguem acima da lâmina d'água, criando corredores verdes de uma beleza absolutamente singular. A sensação de navegar silenciosamente entre esses gigantes vegetais ao amanhecer é uma das mais especiais que a Chapada pode oferecer.
+O passeio começa com um trajeto de canoa pelos canais entre os dendezeiros — palmeiras imponentes que se erguem acima da lâmina d'água, criando corredores verdes de uma beleza absolutamente singular. A sensação de navegar silenciosamente entre esses gigantes vegetais ao amanhecer é uma das mais especiais que a Chapada pode oferecer.
 
 A fauna do Marimbus é extraordinária: dezenas de espécies de aves se misturam em uma sinfonia visual e sonora única. Os guias especializados ajudam a identificar as espécies e explicam o delicado equilíbrio ecológico deste bioma.
 
@@ -525,7 +525,7 @@ O roteiro também inclui um trecho de trilha pelas margens dos alagados, com opo
     difficulty: 'Fácil',
     category: 'Trilha',
     price: '580,00',
-    highlights: ['Passeio de canoa entre buritizeiros centenários', 'Ecossistema único que não existe em outro lugar da Chapada'],
+    highlights: ['Passeio de canoa entre dendezeiros centenários', 'Ecossistema único que não existe em outro lugar da Chapada'],
     included: ['Guia especializado em ecoturismo', 'Passeio de canoa', 'Transporte saindo de Lençóis', 'Seguro de acidentes pessoais'],
     notIncluded: ['Alimentação e bebidas', 'Repelente (essencial — levar de casa)'],
     image: _marimbusBanner,
@@ -679,10 +679,10 @@ O pôr do sol visto da Serra das Paridas é um espetáculo que poucos turistas c
     id: 'vale-do-pati-3-dias',
     slug: 'vale-do-pati-3-dias',
     title: 'Vale do Pati 3 Dias',
-    shortDescription: 'Uma imersão de 3 dias no Vale do Pati, considerado por muitos a trilha mais bonita do Brasil. Cerca de 42 km de paisagens épicas, cachoeiras e hospedagem em casas de nativos.',
-    fullDescription: `O Vale do Pati é considerado por muitos aventureiros como a trilha mais bonita do Brasil. Isolado entre serras de quartzito, o vale preserva um estilo de vida rural autêntico e paisagens que parecem pinturas. Esta travessia de 3 dias, com cerca de 42 km no total, é a forma ideal de vivenciar o Pati em profundidade — dormindo em casas de moradores locais e se banhando em cachoeiras escondidas ao longo do caminho.
+    shortDescription: 'Uma imersão de 3 dias no Vale do Pati, considerado por muitos a trilha mais bonita do Brasil. Cerca de 42 km de paisagens épicas e hospedagem em casas de nativos.',
+    fullDescription: `O Vale do Pati é considerado por muitos aventureiros como a trilha mais bonita do Brasil. Isolado entre serras de quartzito, o vale preserva um estilo de vida rural autêntico e paisagens que parecem pinturas. Esta travessia de 3 dias, com cerca de 42 km no total, é a forma ideal de vivenciar o Pati em profundidade — dormindo em casas de moradores locais e vivenciando o cotidiano do vale ao longo do caminho.
 
-Dia 1 — Saímos de Lençóis e seguimos cerca de 2 horas de transporte até o ponto inicial da trilha. Ao longo do dia, passamos por mirantes deslumbrantes e cachoeiras como a Cachoeira dos Funis e a Cachoeira das Bananeiras, com paradas para banho e contemplação. Ao fim da jornada, somos recebidos para o pernoite em casas de nativos do vale. Distância do dia: 12 km.
+Dia 1 — Saímos de Lençóis e seguimos cerca de 2 horas de transporte até o ponto inicial da trilha. Ao longo do dia, passamos por mirantes deslumbrantes, com paradas para descanso e contemplação. Ao fim da jornada, somos recebidos para o pernoite em casas de nativos do vale. Distância do dia: 12 km.
 
 Dia 2 — Depois do café da manhã, encaramos uma subida desafiadora de cerca de 2 horas até o Morro do Castelo, uma das formações mais imponentes do Pati. Exploramos a Gruta da Lapinha e desfrutamos de um banho de rio revigorante antes de retornar à hospedagem para o jantar e o descanso. Distância do dia: 8 km.
 
@@ -694,7 +694,6 @@ Pela extensão das trilhas e pelos desníveis enfrentados, esta é uma travessia
     category: 'Multi-dias',
     price: '1.900,00',
     highlights: [
-      'Cachoeira dos Funis e Cachoeira das Bananeiras',
       'Subida ao imponente Morro do Castelo',
       'Exploração da Gruta da Lapinha',
       'Trilha do Cachoeirão por Cima',
