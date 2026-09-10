@@ -394,7 +394,11 @@ No segundo dia, percorremos cerca de 12 km de volta, fechando uma travessia ines
     slug: 'cachoeira-do-mosquito-e-poco-do-diabo',
     title: 'Cachoeira do Mosquito e Poço do Diabo',
     shortDescription: 'Dois destinos épicos em um único dia: a elegante Cachoeira do Mosquito e o misterioso Poço do Diabo, com suas águas escuras e profundas.',
-    fullDescription: `Este roteiro combina dois dos destinos mais fascinantes da região de Lençóis em uma única excursão. A Cachoeira do Mosquito deslumbra pela sua beleza clássica — uma queda d'água de 50 metros que se lança sobre uma piscina natural de bordas suaves, formando um ambiente de rara elegância natural.
+    fullDescription: `Este roteiro combina dois dos destinos mais fascinantes da região de Lençóis em uma única excursão. A Cachoeira do Mosquito deslumbra pela sua beleza clássica é um dos encantos naturais da região. Com aproximadamente 50 metros de altura, sua queda d'água proporciona um banho refrescante, enquanto sua parte inferior é um ótimo lugar para descansar e aproveitar o ambiente.
+
+Por que ela se chama "Cachoeira do Mosquito"?
+
+Apesar do nome curioso, a cachoeira não recebeu esse nome por causa dos insetos. A origem está ligada à época do garimpo na região, quando pequenos diamantes eram encontrados no local. Por serem muito pequenos, essas pedras ficaram conhecidas pelos garimpeiros como "mosquitinhos".
 
 Já o Poço do Diabo carrega no nome um toque de mistério que a realidade confirma completamente. Suas águas escuras e profundas têm uma aparência quase sobrenatural, resultado da concentração de taninos vegetais — substâncias que escurecem a água sem nenhum prejuízo para a saúde. O contraste entre a escuridão das águas e a vegetação verde ao redor cria um cenário genuinamente misterioso.
 
