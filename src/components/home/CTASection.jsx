@@ -40,7 +40,7 @@ export default function CTASection() {
             className="inline-flex items-center gap-3 bg-green-500 hover:bg-green-400 text-white px-10 py-5 rounded-full font-bold text-lg transition-all duration-200 active:scale-95 shadow-xl"
           >
             <MessageCircle size={22} />
-            Falar com a Equipe
+            Falar no WhatsApp
           </motion.a>
         </motion.div>
       </div>
