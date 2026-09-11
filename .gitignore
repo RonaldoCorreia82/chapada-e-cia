@@ -28,3 +28,6 @@ dist-ssr
 
 # Arquivo temporário do preview
 vite.config.tmp.mjs
+
+# Fotos removidas de galerias (mantidas localmente, fora do build)
+_removidas/
