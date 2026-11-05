@@ -733,7 +733,7 @@ O dia final da travessia, com saída às 06:00 da manhã com destino à cidade d
     duration: '5 dias',
     difficulty: 'Difícil',
     category: 'Multi-dias',
-    price: '2.890,00',
+    price: '3.000,00',
     highlights: ['Cachoeirão de 100m exclusivo da versão de 5 dias', 'Imersão cultural com moradores tradicionais do vale', 'Saída por Andaraí, subindo a serra do Império e descendo a serra do Ramalho'],
     included: ['Guia especializado de travessia por todos os dias', 'Hospedagem em casas de moradores do vale', 'Todas as refeições durante a travessia', 'Seguro de acidentes pessoais'],
     notIncluded: ['Passagem de avião/ônibus até Lençóis', 'Equipamento de trekking (mochila de 40L, botas impermeáveis, bastões)'],

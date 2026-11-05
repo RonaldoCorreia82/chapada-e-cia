@@ -170,10 +170,9 @@ export default function PacotesPage() {
                   <p className="text-brand-green font-medium text-sm mb-6">{pkg.duracao}</p>
 
                   <div className="mb-6">
-                    <p className="font-heading text-3xl font-black text-brand-green-dark">
-                      {pkg.preco}
+                    <p className="font-heading text-lg font-bold text-brand-green-dark">
+                      Consulte valores e disponibilidade
                     </p>
-                    <p className="text-xs text-gray-500 mt-1">por pessoa · consultar disponibilidade</p>
                   </div>
 
                   <div className="mb-6">
